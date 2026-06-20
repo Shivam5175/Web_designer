@@ -18,6 +18,19 @@ npm run dev
 Then open the URL Vite prints (defaults to http://localhost:5173). Drag to orbit
 the car; it auto-rotates on the turntable.
 
+## Deploy
+
+**GitHub Pages (automatic).** A workflow at `.github/workflows/deploy.yml` builds
+and deploys on every push to `main`. One-time setup: repo **Settings → Pages →
+Build and deployment → Source: GitHub Actions**. The site then publishes to
+`https://shivam5175.github.io/Web_designer/`.
+
+**Vercel / Netlify.** Import the repo — Vite is auto-detected (build `npm run build`,
+output `dist`). No config needed; the app serves from the root there.
+
+The Vite `base` switches automatically: `/Web_designer/` when the Pages workflow
+sets `DEPLOY_TARGET=gh-pages`, `/` everywhere else.
+
 ## Tech stack
 
 | Layer            | Choice                                   |

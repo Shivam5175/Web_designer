@@ -4,7 +4,9 @@ import { useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 import { useConfig } from '../store.js'
 
-const MODEL_URL = '/models/ToyCar.glb'
+// BASE_URL respects the Vite `base` so the model resolves under a subpath
+// (GitHub Pages) as well as at the root (Vercel / Netlify / dev).
+const MODEL_URL = `${import.meta.env.BASE_URL}models/ToyCar.glb`
 
 /**
  * A real, PBR glTF car — Khronos' CC0 "ToyCar" (clearcoat car paint, metallic
